@@ -1,0 +1,10 @@
+data/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+settings.json
+chats.json
